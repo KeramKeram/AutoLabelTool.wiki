@@ -15,6 +15,8 @@ Parameters
 *  xmlTemplate - Xml template for Pascal VOC Format, do not change this.
 * className - This tool was create to generate files compatible with ImageAi, className is not only label class name but name of the dir who is used during training process.
 
-In OutputFiles section we have only one parameter. Output folder for generated images(by script).
+In OutputFiles section we have two parameters. 
+* OutputFolder - Output folder for generated images(by script).
+* pathToFileInMLProgram - This path is used by ML program to determine where image for train is. This path is write(path marker) in generated xml files.
 
 In TemplateConfArea section we define rectangle area in background where we want to put augmented images. If area is bigger than augmented image we randomly chaining coordinates but image will be always in borders of area. 
