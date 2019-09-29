@@ -3,6 +3,7 @@ Welcome to the AutoLabelTool wiki!
 
 Configuration file is called configuration.ini.
 First we have InputFiles section. In this section we have configurations for files or dirs.
+
 `[InputFiles]`
 `Template: template.jpg`
 `ImagesToPasteDir: examples`
@@ -18,5 +19,6 @@ Parameters
 In OutputFiles section we have two parameters. 
 * OutputFolder - Output folder for generated images(by script).
 * pathToFileInMLProgram - This path is used by ML program to determine where image for train is. This path is write(path marker) in generated xml files.
+* resizeRatio: 10 - We can scale output image.
 
 In TemplateConfArea section we define rectangle area in background where we want to put augmented images. If area is bigger than augmented image we randomly chaining coordinates but image will be always in borders of area. 
